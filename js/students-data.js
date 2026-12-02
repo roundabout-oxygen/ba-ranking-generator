@@ -1,7 +1,7 @@
 /**
  * ブルーアーカイブ 全生徒マスターデータ
- * 自動生成日時: 2026-09-25 16:09:37 (JST)
- * 登録生徒数: 277 名
+ * 自動生成日時: 2026-12-02 09:55:27 (JST)
+ * 登録生徒数: 283 名
  */
 
 window.DEFAULT_STUDENTS = [
@@ -116,6 +116,14 @@ window.DEFAULT_STUDENTS = [
     "alt": "アズサ_icon.png",
     "reading": "あずさ",
     "wikiLink": "アズサ"
+  },
+  {
+    "name": "アズサ（レーシング）",
+    "imgFile": "アズサ（レーシング）_icon.png",
+    "iconUrl": "https://bluearchive.wikiru.jp/attach2/696D67_E382A2E382BAE382B5EFBC88E383ACE383BCE382B7E383B3E382B0EFBC895F69636F6E2E706E67.png",
+    "alt": "アズサ（レーシング）_icon.png",
+    "reading": "あずさ（れーしんぐ）",
+    "wikiLink": "アズサ（レーシング）"
   },
   {
     "name": "アズサ（水着）",
@@ -356,6 +364,14 @@ window.DEFAULT_STUDENTS = [
     "alt": "ウミカ_icon2.png",
     "reading": "うみか",
     "wikiLink": "ウミカ"
+  },
+  {
+    "name": "ウララ",
+    "imgFile": "ウララ_icon.png",
+    "iconUrl": "https://bluearchive.wikiru.jp/attach2/696D67_E382A6E383A9E383A95F69636F6E2E706E67.png",
+    "alt": "ウララ_icon.png",
+    "reading": "うらら",
+    "wikiLink": "ウララ"
   },
   {
     "name": "エイミ",
@@ -1166,6 +1182,14 @@ window.DEFAULT_STUDENTS = [
     "wikiLink": "ツバキ（ガイド）"
   },
   {
+    "name": "ツムギ",
+    "imgFile": "ツムギ_icon2.png",
+    "iconUrl": "https://bluearchive.wikiru.jp/attach2/696D67_E38384E383A0E382AE5F69636F6E322E706E67.png",
+    "alt": "ツムギ_icon2.png",
+    "reading": "つむぎ",
+    "wikiLink": "ツムギ"
+  },
+  {
     "name": "ツルギ",
     "imgFile": "ツルギ_icon.png",
     "iconUrl": "https://bluearchive.wikiru.jp/attach2/696D67_E38384E383ABE382AE5F69636F6E2E706E67.png",
@@ -1566,6 +1590,14 @@ window.DEFAULT_STUDENTS = [
     "wikiLink": "ヒフミ"
   },
   {
+    "name": "ヒフミ（レーシング）",
+    "imgFile": "ヒフミ（レーシング）_icon.png",
+    "iconUrl": "https://bluearchive.wikiru.jp/attach2/696D67_E38392E38395E3839FEFBC88E383ACE383BCE382B7E383B3E382B0EFBC895F69636F6E2E706E67.png",
+    "alt": "ヒフミ（レーシング）_icon.png",
+    "reading": "ひふみ（れーしんぐ）",
+    "wikiLink": "ヒフミ（レーシング）"
+  },
+  {
     "name": "ヒフミ（水着）",
     "imgFile": "ヒフミ_水着_icon.png",
     "iconUrl": "https://bluearchive.wikiru.jp/attach2/696D67_E38392E38395E3839F5FE6B0B4E79D805F69636F6E2E706E67.png",
@@ -1740,6 +1772,14 @@ window.DEFAULT_STUDENTS = [
     "alt": "マシロ_水着_icon.png",
     "reading": "ましろ（水着）",
     "wikiLink": "マシロ（水着）"
+  },
+  {
+    "name": "マナミ",
+    "imgFile": "マナミ_icon.png",
+    "iconUrl": "https://bluearchive.wikiru.jp/attach2/696D67_E3839EE3838AE3839F5F69636F6E2E706E67.png",
+    "alt": "マナミ_icon.png",
+    "reading": "まなみ",
+    "wikiLink": "マナミ"
   },
   {
     "name": "マリナ",
@@ -2110,6 +2150,14 @@ window.DEFAULT_STUDENTS = [
     "wikiLink": "ヨシミ（バンド）"
   },
   {
+    "name": "ラナ",
+    "imgFile": "ラナ_icon.png",
+    "iconUrl": "https://bluearchive.wikiru.jp/attach2/696D67_E383A9E3838A5F69636F6E2E706E67.png",
+    "alt": "ラナ_icon.png",
+    "reading": "らな",
+    "wikiLink": "ラナ"
+  },
+  {
     "name": "ラブ",
     "imgFile": "ラブ_icon.png",
     "iconUrl": "https://bluearchive.wikiru.jp/attach2/696D67_E383A9E383965F69636F6E2E706E67.png",
@@ -2223,6 +2271,6 @@ window.DEFAULT_STUDENTS = [
   }
 ];
 window.STUDENTS_METADATA = {
-  lastUpdated: "2026-09-25 16:09:37 (JST)",
-  count: 277
+  lastUpdated: "2026-12-02 09:55:27 (JST)",
+  count: 283
 };
