@@ -1,0 +1,69 @@
+name: Monthly Blue Archive Students Auto-Update & Deploy
+
+on:
+  schedule:
+    # 毎月1日 日本時間午前9時 (UTC 00:00)
+    - cron: '0 0 1 * *'
+  workflow_dispatch: # GitHubのActions画面から手動実行も可能
+  push:
+    branches: ["main"] # 通常の手動編集時にもGitHub Pagesへ自動反映
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  update-data:
+    # schedule（月1回）または手動実行時のみWikiから最新生徒データを取得
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Run student data updater script
+        run: python scripts/update_students.py
+
+      - name: Commit and push if data changed
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "🤖 [Auto] Update students data from Blue Archive Wiki"
+          file_pattern: "data/students-data.json js/students-data.js"
+          commit_user_name: "github-actions[bot]"
+          commit_user_email: "github-actions[bot]@users.noreply.github.com"
+
+  deploy:
+    needs: update-data
+    # update-data が成功した時、または push イベントでスキップされた時にデプロイを実行
+    if: always() && (needs.update-data.result == 'success' || needs.update-data.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
